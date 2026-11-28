@@ -25,7 +25,22 @@
 		font-weight: 400;
 	}
 
+	:global(h2) {
+		margin-bottom: 2rem;
+		padding: 0.25em 0.5em 0.125em;
+		width: max-content;
+		font-size: 0.875rem;
+		font-weight: 400;
+
+		background-color: blue;
+		color: white;
+		opacity: 0.5;
+		background-size: 4px 4px;
+		background-image: repeating-linear-gradient(45deg, blue 0, blue 1px, white, white 50%);
+	}
+
 	:global(ul) {
+		margin-bottom: 4rem;
 		padding: 0;
 		list-style-type: none;
 		display: flex;
